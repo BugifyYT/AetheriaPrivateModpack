@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcVersion": "1.21.11",
   "fabricVersion": "0.20.1",
-  "changelog": "Initial Aetheria modpack release. Weapon-related mods are not included.",
+  "changelog": "Aetheria 1.0.1: added missing non-weapon mods and supporting libraries.",
   "files": [
     {
       "path": "mods/advancednetherite-fabric-2.4.0-1.21.11.jar",
