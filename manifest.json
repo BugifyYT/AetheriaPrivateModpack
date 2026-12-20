@@ -40,6 +40,13 @@
       "required": true
     },
     {
+      "path": "mods/basicweapons-fabric-2.3.8+1.21.11.jar",
+      "sha256": "a701d8827138dee88fa9f9dbef67dbfe4f0007f3cb82374884e83eda0638fc4b",
+      "size": 316336,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/basicweapons-fabric-2.3.8%2B1.21.11.jar",
+      "required": true
+    },
+    {
       "path": "mods/cloth-config-21.11.169-fabric.jar",
       "sha256": "a0a8ecbce599f6f478fb460ab3cd7836a44e2860d75070a5e141117020a690e5",
       "size": 1149266,
@@ -100,6 +107,13 @@
       "sha256": "602560aa5bbcf07a6c4a99740c9643cd196d7e4233d767a3d587ee2ef52c1730",
       "size": 634495,
       "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/fantasy-armor-1.3.1-1.21.11-fabric.jar",
+      "required": true
+    },
+    {
+      "path": "mods/fantasy-weapons-1.0-1.21.11-fabric.jar",
+      "sha256": "65b95edbf3d0d92dfc8f665945c7d42aa8c30b8fd2ba13b8a48791d7adbfef2c",
+      "size": 271389,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/fantasy-weapons-1.0-1.21.11-fabric.jar",
       "required": true
     },
     {
