@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "mcVersion": "1.21.11",
   "fabricVersion": "0.20.1",
-  "changelog": "Initial Aetheria modpack release.",
+  "changelog": "Initial Aetheria modpack release. Weapon-related mods are not included.",
   "files": [
     {
       "path": "mods/advancednetherite-fabric-2.4.0-1.21.11.jar",
@@ -30,13 +30,6 @@
       "sha256": "661395d6f0bef0d3a794e2db74df5600c7387ba6fb946b172315977201a667c7",
       "size": 568474,
       "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/architectury-19.0.1-fabric.jar",
-      "required": true
-    },
-    {
-      "path": "mods/basicweapons-fabric-2.3.8+1.21.11.jar",
-      "sha256": "a701d8827138dee88fa9f9dbef67dbfe4f0007f3cb82374884e83eda0638fc4b",
-      "size": 316336,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/basicweapons-fabric-2.3.8%2B1.21.11.jar",
       "required": true
     },
     {
@@ -93,13 +86,6 @@
       "sha256": "602560aa5bbcf07a6c4a99740c9643cd196d7e4233d767a3d587ee2ef52c1730",
       "size": 634495,
       "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/fantasy-armor-1.3.1-1.21.11-fabric.jar",
-      "required": true
-    },
-    {
-      "path": "mods/fantasy-weapons-1.0-1.21.11-fabric.jar",
-      "sha256": "65b95edbf3d0d92dfc8f665945c7d42aa8c30b8fd2ba13b8a48791d7adbfef2c",
-      "size": 271389,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/fantasy-weapons-1.0-1.21.11-fabric.jar",
       "required": true
     },
     {
