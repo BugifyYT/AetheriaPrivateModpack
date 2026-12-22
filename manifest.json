@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "mcVersion": "1.21.11",
   "fabricVersion": "0.20.1",
-  "changelog": "Aetheria 1.0.2: added aetheria-lock 1.0.0.",
+  "changelog": "Aetheria 1.0.3: added six uploaded mods and refreshed Aetheria Lock.",
   "files": [
     {
       "path": "mods/advancednetherite-fabric-2.4.0-1.21.11.jar",
@@ -13,8 +13,8 @@
     },
     {
       "path": "mods/aetheria-lock-1.0.0.jar",
-      "sha256": "d370f0f3808c1ef0e84a4eda17fd1f459245358a77b073911cb104eb0ef37416",
-      "size": 6826,
+      "sha256": "3bbcbfc80dc3d80a70a51f33a6053cd3e94a8cd63afba1b973d8ea367a348cd5",
+      "size": 7401,
       "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/aetheria-lock-1.0.0.jar",
       "required": true
     },
@@ -124,6 +124,20 @@
       "required": true
     },
     {
+      "path": "mods/FarmersDelight-1.21.11-3.6.16+refabricated.jar",
+      "sha256": "0cf49e7251a018acaa0cc4d3b394b3b311a2457910200697001b9aeb404c072d",
+      "size": 3342279,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/FarmersDelight-1.21.11-3.6.16%2Brefabricated.jar",
+      "required": true
+    },
+    {
+      "path": "mods/Gamma-Utils-2.5.10+mc1.21.11.jar",
+      "sha256": "90a1f671dd6fd784031b9d337c5966f77cdde991dada6296372f6fb4cbd1726f",
+      "size": 102032,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/Gamma-Utils-2.5.10%2Bmc1.21.11.jar",
+      "required": true
+    },
+    {
       "path": "mods/Garden.Trails-fabric-1.21.11-0.3.0.jar",
       "sha256": "c8db2de31e06de13fc71a818bde8cb3b1a03970c911fe89ecc7d1306c13fe0e4",
       "size": 872826,
@@ -135,6 +149,13 @@
       "sha256": "2fac1398ccc7053d9eebd915d0f0ea512a32b699bc10a5806abe61f074b3b4bc",
       "size": 821946,
       "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/geckolib-fabric-1.21.11-5.4.7.jar",
+      "required": true
+    },
+    {
+      "path": "mods/jei-1.21.11-fabric-27.55.0.122.jar",
+      "sha256": "64427d1a8e897ee30ef51194c60dcbf812cc3a9fa4499ec5976fc566fceb79c3",
+      "size": 7132734,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/jei-1.21.11-fabric-27.55.0.122.jar",
       "required": true
     },
     {
@@ -194,6 +215,20 @@
       "required": true
     },
     {
+      "path": "mods/moredelight-25.12.10-1.21.11-fabric.jar",
+      "sha256": "295cadc0eab2d7976a9e54576c5e6f1b545e508dbb4b4a018fcc10a4c1cc2ce9",
+      "size": 158107,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/moredelight-25.12.10-1.21.11-fabric.jar",
+      "required": true
+    },
+    {
+      "path": "mods/mynethersdelight-3.3.0-1.10.4-fabric+1.21.11.jar",
+      "sha256": "5a3f5d78e9d5e9a95fdf025e20645788c786866eb9c507e4f93a74ef16e5e523",
+      "size": 1247964,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/mynethersdelight-3.3.0-1.10.4-fabric%2B1.21.11.jar",
+      "required": true
+    },
+    {
       "path": "mods/noisium-fabric-2.8.3+mc1.21.11.jar",
       "sha256": "0938ae7ea35609e581caaafac6d2b42bf53d0d4db93a915784f7b7b416cc30f8",
       "size": 225560,
@@ -205,6 +240,13 @@
       "sha256": "557d347df37d559937792f4fca86227d92958f26247db67515a60593745a207f",
       "size": 102828,
       "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/reforged_armors-fabric-1.21.11-1.0.0.1.jar",
+      "required": true
+    },
+    {
+      "path": "mods/rusticdelight-fabric-1.21.11-1.7.2.jar",
+      "sha256": "46d0c5a5011c773cfadef7c94bd62d2f2aaa1af9ce4e6a98e00b55dfe3d1b174",
+      "size": 1040373,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/rusticdelight-fabric-1.21.11-1.7.2.jar",
       "required": true
     },
     {
