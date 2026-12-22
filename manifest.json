@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "mcVersion": "1.21.11",
   "fabricVersion": "0.20.1",
-  "changelog": "Aetheria 1.0.3: added six uploaded mods and refreshed Aetheria Lock.",
+  "changelog": "Aetheria 1.0.4: added Mezz Config.",
   "files": [
     {
       "path": "mods/advancednetherite-fabric-2.4.0-1.21.11.jar",
@@ -191,6 +191,13 @@
       "sha256": "e82bdf7b25fd29792282880bc623c053438a383410ca9d98618393895c18d560",
       "size": 918721,
       "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/lukis-strongholds-v1.0.jar",
+      "required": true
+    },
+    {
+      "path": "mods/mezz_config-1.21.11-fabric-0.7.6.jar",
+      "sha256": "2a7b3f6613b90787b6dc8caa1f249d05732baae6d2d635893285dd4e9ef4e4d5",
+      "size": 395154,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/mezz_config-1.21.11-fabric-0.7.6.jar",
       "required": true
     },
     {
