@@ -8,273 +8,273 @@
       "path": "mods/advancednetherite-fabric-2.4.0-1.21.11.jar",
       "sha256": "b92faf0f1cfbe88cd48a0f2e1cda7380bd3b3796726f0509a1804fb79a763c74",
       "size": 563686,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/advancednetherite-fabric-2.4.0-1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/advancednetherite-fabric-2.4.0-1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/aetheria-lock-1.0.0.jar",
       "sha256": "d370f0f3808c1ef0e84a4eda17fd1f459245358a77b073911cb104eb0ef37416",
       "size": 6826,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/aetheria-lock-1.0.0.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/aetheria-lock-1.0.0.jar",
       "required": true
     },
     {
       "path": "mods/Amplified_Nether_26.2_v1.2.16.jar",
       "sha256": "fc49dc7f0b9e4cef665e60a97f29b5589025fb9e19b13222d9767e178093eaed",
       "size": 108430,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/Amplified_Nether_26.2_v1.2.16.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/Amplified_Nether_26.2_v1.2.16.jar",
       "required": true
     },
     {
       "path": "mods/ancientstructures-fabric-1.21.11-0.2.0.jar",
       "sha256": "bc4616ea62bfc1e8868c757ad5579ca71f660b6e0511ab79f72c7e0f1bb732b5",
       "size": 540536,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/ancientstructures-fabric-1.21.11-0.2.0.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/ancientstructures-fabric-1.21.11-0.2.0.jar",
       "required": true
     },
     {
       "path": "mods/architectury-19.0.1-fabric.jar",
       "sha256": "661395d6f0bef0d3a794e2db74df5600c7387ba6fb946b172315977201a667c7",
       "size": 568474,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/architectury-19.0.1-fabric.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/architectury-19.0.1-fabric.jar",
       "required": true
     },
     {
       "path": "mods/armoroftheages-fabric-1.21.11-1.6.0.jar",
       "sha256": "6800cb30f480716f7ff4af3fa1019fe1d643e628f53f22bddf7f4172ada01b39",
       "size": 552485,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/armoroftheages-fabric-1.21.11-1.6.0.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/armoroftheages-fabric-1.21.11-1.6.0.jar",
       "required": true
     },
     {
       "path": "mods/basicweapons-fabric-2.3.8+1.21.11.jar",
       "sha256": "a701d8827138dee88fa9f9dbef67dbfe4f0007f3cb82374884e83eda0638fc4b",
       "size": 316336,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/basicweapons-fabric-2.3.8%2B1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/basicweapons-fabric-2.3.8%2B1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/cloth-config-21.11.169-fabric.jar",
       "sha256": "a0a8ecbce599f6f478fb460ab3cd7836a44e2860d75070a5e141117020a690e5",
       "size": 1149266,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/cloth-config-21.11.169-fabric.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/cloth-config-21.11.169-fabric.jar",
       "required": true
     },
     {
       "path": "mods/Dawn.Of.Time-fabric-1.21.11-0.9.1.jar",
       "sha256": "70fd3b1daad8f669c40ede3183a671c49daba0d0a74466c713b09218b5210815",
       "size": 3660150,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/Dawn.Of.Time-fabric-1.21.11-0.9.1.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/Dawn.Of.Time-fabric-1.21.11-0.9.1.jar",
       "required": true
     },
     {
       "path": "mods/dungeons-and-taverns-woodland-mansion-overhaul-2.1.jar",
       "sha256": "60fe159168f8ddf67de16b3d321e7be73a8542620f014a2af74eb0b4a29bb5e2",
       "size": 5864747,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/dungeons-and-taverns-woodland-mansion-overhaul-2.1.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/dungeons-and-taverns-woodland-mansion-overhaul-2.1.jar",
       "required": true
     },
     {
       "path": "mods/end_villager_outpost-1.1.1-fabric-1.21.11.jar",
       "sha256": "447346734b06c0f25cdf38736b252521358795139c72ccd221ede1f902a77c2b",
       "size": 80104,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/end_villager_outpost-1.1.1-fabric-1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/end_villager_outpost-1.1.1-fabric-1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/enderscape-fabric-2.1.0+mc1.21.11.jar",
       "sha256": "0012a0ccba7ab27c4fe08b95c7c5398cee5c478ee9b9db604578ac7ff9c3523b",
       "size": 110399918,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/enderscape-fabric-2.1.0%2Bmc1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/enderscape-fabric-2.1.0%2Bmc1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/ExplorersCompass-1.21.11-2.5.1-fabric.jar",
       "sha256": "0f16ac1ed5dc9612de2955126277db6615dd742e16c9ddbc22ce79d3afc98271",
       "size": 176925,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/ExplorersCompass-1.21.11-2.5.1-fabric.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/ExplorersCompass-1.21.11-2.5.1-fabric.jar",
       "required": true
     },
     {
       "path": "mods/Explorify.v1.6.6.mod.jar",
       "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77",
       "size": 775401,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/Explorify.v1.6.6.mod.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/Explorify.v1.6.6.mod.jar",
       "required": true
     },
     {
       "path": "mods/fabric-api-0.141.7+1.21.11.jar",
       "sha256": "63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be",
       "size": 2426111,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/fabric-api-0.141.7%2B1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/fabric-api-0.141.7%2B1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/fantasy-armor-1.3.1-1.21.11-fabric.jar",
       "sha256": "602560aa5bbcf07a6c4a99740c9643cd196d7e4233d767a3d587ee2ef52c1730",
       "size": 634495,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/fantasy-armor-1.3.1-1.21.11-fabric.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/fantasy-armor-1.3.1-1.21.11-fabric.jar",
       "required": true
     },
     {
       "path": "mods/fantasy-weapons-1.0-1.21.11-fabric.jar",
       "sha256": "65b95edbf3d0d92dfc8f665945c7d42aa8c30b8fd2ba13b8a48791d7adbfef2c",
       "size": 271389,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/fantasy-weapons-1.0-1.21.11-fabric.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/fantasy-weapons-1.0-1.21.11-fabric.jar",
       "required": true
     },
     {
       "path": "mods/Garden.Trails-fabric-1.21.11-0.3.0.jar",
       "sha256": "c8db2de31e06de13fc71a818bde8cb3b1a03970c911fe89ecc7d1306c13fe0e4",
       "size": 872826,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/Garden.Trails-fabric-1.21.11-0.3.0.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/Garden.Trails-fabric-1.21.11-0.3.0.jar",
       "required": true
     },
     {
       "path": "mods/geckolib-fabric-1.21.11-5.4.7.jar",
       "sha256": "2fac1398ccc7053d9eebd915d0f0ea512a32b699bc10a5806abe61f074b3b4bc",
       "size": 821946,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/geckolib-fabric-1.21.11-5.4.7.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/geckolib-fabric-1.21.11-5.4.7.jar",
       "required": true
     },
     {
       "path": "mods/lithostitched-1.7.2-fabric-21.11.jar",
       "sha256": "5d6871b27a6c332e3a77af8fc43203304e3f5df87d90023696ad3c06911c2182",
       "size": 813076,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/lithostitched-1.7.2-fabric-21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/lithostitched-1.7.2-fabric-21.11.jar",
       "required": true
     },
     {
       "path": "mods/lukis-ancient-cities-v1.2.jar",
       "sha256": "b7ac57ef8f18a46ba2fbac4458450145153a77a28dd2071aba2959dff81ec574",
       "size": 2994979,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/lukis-ancient-cities-v1.2.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/lukis-ancient-cities-v1.2.jar",
       "required": true
     },
     {
       "path": "mods/lukis-crazy-chambers-1.0.3.jar",
       "sha256": "3f6b99ba679cb7710cced4cab405597b5692dea345026d3f722a0a7c77566444",
       "size": 2185425,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/lukis-crazy-chambers-1.0.3.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/lukis-crazy-chambers-1.0.3.jar",
       "required": true
     },
     {
       "path": "mods/lukis-grand-capitals-1.1.3.jar",
       "sha256": "58182dc8d306afd944e708e0480d939a9adc3fcdab75c0bebd122a32c63d3851",
       "size": 9037598,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/lukis-grand-capitals-1.1.3.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/lukis-grand-capitals-1.1.3.jar",
       "required": true
     },
     {
       "path": "mods/lukis-strongholds-v1.0.jar",
       "sha256": "e82bdf7b25fd29792282880bc623c053438a383410ca9d98618393895c18d560",
       "size": 918721,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/lukis-strongholds-v1.0.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/lukis-strongholds-v1.0.jar",
       "required": true
     },
     {
       "path": "mods/MoogsNetherStructures-universal-1.21-3.2.1.jar",
       "sha256": "1b6c8dc565cec64517fd4178295cf8b1dce23dbd1a3be95a8e008b4617c9ba4e",
       "size": 5048648,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/MoogsNetherStructures-universal-1.21-3.2.1.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/MoogsNetherStructures-universal-1.21-3.2.1.jar",
       "required": true
     },
     {
       "path": "mods/MoogsStructureLib-fabric-1.21.11-4.1.1.jar",
       "sha256": "df91ee5a0913f5491045386bf13d32ec1a36a3e4a8dff3191d293af29198ca74",
       "size": 1186253,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/MoogsStructureLib-fabric-1.21.11-4.1.1.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/MoogsStructureLib-fabric-1.21.11-4.1.1.jar",
       "required": true
     },
     {
       "path": "mods/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
       "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22",
       "size": 2346700,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
       "required": true
     },
     {
       "path": "mods/noisium-fabric-2.8.3+mc1.21.11.jar",
       "sha256": "0938ae7ea35609e581caaafac6d2b42bf53d0d4db93a915784f7b7b416cc30f8",
       "size": 225560,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/noisium-fabric-2.8.3%2Bmc1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/noisium-fabric-2.8.3%2Bmc1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/reforged_armors-fabric-1.21.11-1.0.0.1.jar",
       "sha256": "557d347df37d559937792f4fca86227d92958f26247db67515a60593745a207f",
       "size": 102828,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/reforged_armors-fabric-1.21.11-1.0.0.1.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/reforged_armors-fabric-1.21.11-1.0.0.1.jar",
       "required": true
     },
     {
       "path": "mods/sparsestructures-fabric-1.21.11-3.1.1.jar",
       "sha256": "34050591e30ef8dd8e58d76699a926a413cb1338ce83a16a4db7e027f2fa48ce",
       "size": 121347,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/sparsestructures-fabric-1.21.11-3.1.1.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/sparsestructures-fabric-1.21.11-3.1.1.jar",
       "required": true
     },
     {
       "path": "mods/stargate-1.7.0+1.21.11.jar",
       "sha256": "946d90da417a53fc17c2977ecf57bca7f49a9ea63dc29c718757c8505a236be9",
       "size": 377611,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/stargate-1.7.0%2B1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/stargate-1.7.0%2B1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/terrain_slabs-fabric-3.3.3.jar",
       "sha256": "9237db680e85ac68209524a7ed22d9c864b74050c70771db590d32e0d3d79ee7",
       "size": 384844,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/terrain_slabs-fabric-3.3.3.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/terrain_slabs-fabric-3.3.3.jar",
       "required": true
     },
     {
       "path": "mods/trek-B0.6.2.jar",
       "sha256": "5ea0837a4b1ef02cc702d7e7e49a245f4857591696183b9d2fe56c574cbfc022",
       "size": 12461621,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/trek-B0.6.2.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/trek-B0.6.2.jar",
       "required": true
     },
     {
       "path": "mods/tru.e-ending-1.1.4d.jar",
       "sha256": "b1c02ad08d55bec6eb197a43325429b36799058ffc2d1ad389955b990fffd03e",
       "size": 5564356,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/tru.e-ending-1.1.4d.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/tru.e-ending-1.1.4d.jar",
       "required": true
     },
     {
       "path": "mods/u_sea-1.2.5+mc1.19-1.21.11.jar",
       "sha256": "4388981774f844f7f42e712ae34406d90b2b2e2119e76c36dbff8a2e3a5ee923",
       "size": 556462,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/u_sea-1.2.5%2Bmc1.19-1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/u_sea-1.2.5%2Bmc1.19-1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/ukulib-1.10.2+1.21.11.jar",
       "sha256": "3af87dbb2b84f0cb5bc21da5fa3818d22780e30c8b6c02cce7afa37847b89aaf",
       "size": 464276,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/ukulib-1.10.2%2B1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/ukulib-1.10.2%2B1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/ukus-armor-hud-0.10.2+mc1.21.11.jar",
       "sha256": "06f76fbc8351db3a60ef3312a9090c8379e82f8861eb478a6cefe503f2508758",
       "size": 47958,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/ukus-armor-hud-0.10.2%2Bmc1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/ukus-armor-hud-0.10.2%2Bmc1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/worlds-1.8.0.1-1.21.11.jar",
       "sha256": "cb1ecf438a1b609fb95c588ef023bae9d28ec4051e929f11528f52ad4e54e322",
       "size": 288220,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/worlds-1.8.0.1-1.21.11.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/worlds-1.8.0.1-1.21.11.jar",
       "required": true
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
       "sha256": "49c279bc28c80ca17d6c21c3dd299ec1c115b892272f21b3f034ed782829babd",
       "size": 1126948,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/files/yet_another_config_lib_v3-3.8.2%2B1.21.11-fabric.jar",
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/yet_another_config_lib_v3-3.8.2%2B1.21.11-fabric.jar",
       "required": true
     }
   ]
