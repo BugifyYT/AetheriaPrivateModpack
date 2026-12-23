@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "mcVersion": "1.21.11",
   "fabricVersion": "0.20.1",
-  "changelog": "Aetheria 1.0.4: added Mezz Config.",
+  "changelog": "Aetheria 1.0.5: updated Aetheria Lock to 1.1.1.",
   "files": [
     {
       "path": "mods/advancednetherite-fabric-2.4.0-1.21.11.jar",
@@ -12,10 +12,10 @@
       "required": true
     },
     {
-      "path": "mods/aetheria-lock-1.0.0.jar",
-      "sha256": "3bbcbfc80dc3d80a70a51f33a6053cd3e94a8cd63afba1b973d8ea367a348cd5",
-      "size": 7401,
-      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/aetheria-lock-1.0.0.jar",
+      "path": "mods/aetheria-lock-1.1.1.jar",
+      "sha256": "4b4a98ce3dd369703c1c091f6b5132c34742dfa838da2b97f24a549d806f6141",
+      "size": 2814754,
+      "url": "https://github.com/BugifyYT/AetheriaPrivateModpack/releases/download/manifest/aetheria-lock-1.1.1.jar",
       "required": true
     },
     {
