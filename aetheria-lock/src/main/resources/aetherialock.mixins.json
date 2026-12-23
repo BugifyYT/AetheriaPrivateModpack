@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.aetheria.lock.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftMixin", "ScreenInvoker", "PressableInvoker", "TitleScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
