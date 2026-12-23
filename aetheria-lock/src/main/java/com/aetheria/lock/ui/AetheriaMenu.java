@@ -10,10 +10,12 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.PlayerSkinDrawer;
 import net.minecraft.client.gui.screen.TitleScreen;
-import net.minecraft.client.gui.screen.multiplayer.MultiplayerScreen;
+import net.minecraft.client.gui.screen.multiplayer.ConnectScreen;
 import net.minecraft.client.gui.widget.ClickableWidget;
 import net.minecraft.client.gui.widget.PressableWidget;
 import net.minecraft.client.input.AbstractInput;
+import net.minecraft.client.network.ServerAddress;
+import net.minecraft.client.network.ServerInfo;
 import net.minecraft.entity.player.SkinTextures;
 import net.minecraft.text.Text;
 
@@ -26,6 +28,7 @@ import java.util.function.Supplier;
 /** Rebuilds the vanilla title screen as the Aetheria launcher's home screen. */
 public final class AetheriaMenu {
     private static final String MINECRAFT_VERSION = "1.21.11";
+    private static final String SERVER_ADDRESS = "aetheria.gleeze.com";
 
     private static TitleScreen current;
     private static Layout layout;
@@ -68,13 +71,13 @@ public final class AetheriaMenu {
             }
         }
 
-        // Bottom row: Play, [Singleplayer, Multiplayer], Exit Game
+        // Bottom row: Play (direct Aetheria connection), [Singleplayer, Multiplayer], Exit Game
         int x = 56;
         int y = layout.buttonTop();
         ClickableWidget multiplayer = vanilla.get("menu.multiplayer");
         multiplayerBlocked = multiplayer != null && !multiplayer.active;
         AetheriaButton play = new AetheriaButton(layout, Painter.Style.PRIMARY, Text.literal("Play"), x, y, 164, 58, 300,
-                input -> openMultiplayer(client, title, multiplayer, input));
+                input -> connectToAetheria(client, title));
         play.active = !multiplayerBlocked;
         screen.aetheria$add(play);
         x += 180;
@@ -97,14 +100,14 @@ public final class AetheriaMenu {
                     x, y, 148, 58, 380, input -> client.scheduleStop()));
         }
 
-        // Top navigation
+        // Top navigation uses the same bold Hanken font as the updated Home tab.
         GameCanvas measure = new GameCanvas(null, pixelsPerUnit());
-        int navX = 68 + measure.textWidth("Home", Canvas.Font.BODY) + 29;
+        int navX = 68 + measure.textWidth("Home", Canvas.Font.BUTTON) + 29;
         for (String key : new String[]{"menu.options", "options.language", "options.accessibility"}) {
             ClickableWidget original = vanilla.get(key);
             if (original == null) continue;
             Text label = key.equals("menu.options") ? Text.literal("Settings") : original.getMessage();
-            int width = measure.textWidth(label.getString(), Canvas.Font.BODY);
+            int width = measure.textWidth(label.getString(), Canvas.Font.BUTTON);
             screen.aetheria$add(new AetheriaButton(layout, Painter.Style.NAV, label, navX - 8, 8, width + 16, 34, 0,
                     input -> press(original, input)));
             navX += width + 29;
@@ -132,10 +135,10 @@ public final class AetheriaMenu {
         if (original instanceof PressableWidget) ((PressableInvoker) original).aetheria$press(input);
     }
 
-    private static void openMultiplayer(MinecraftClient client, TitleScreen title, ClickableWidget multiplayer,
-                                        AbstractInput input) {
-        if (multiplayer != null) press(multiplayer, input);
-        else client.setScreen(new MultiplayerScreen(title));
+    /** Connects directly to the configured Aetheria server when Play is pressed. */
+    private static void connectToAetheria(MinecraftClient client, TitleScreen title) {
+        ServerInfo server = new ServerInfo("Aetheria", SERVER_ADDRESS, ServerInfo.ServerType.OTHER);
+        ConnectScreen.connect(title, client, ServerAddress.parse(SERVER_ADDRESS), server, false, null);
     }
 
     public static boolean render(TitleScreen title, DrawContext context, int mouseX, int mouseY, float delta) {
