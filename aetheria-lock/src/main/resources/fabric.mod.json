@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "aetherialock",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "name": "Aetheria Lock",
   "description": "Aetheria main menu: a Play button to the server list, no singleplayer, and Exit Game. Client-side only.",
   "license": "MIT",
