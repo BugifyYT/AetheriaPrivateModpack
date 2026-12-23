@@ -1,5 +1,7 @@
 package com.aetheria.lock.ui;
 
+import org.joml.Matrix3x2f;
+
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.Click;
 import net.minecraft.client.gui.DrawContext;
@@ -43,7 +45,7 @@ final class AetheriaButton extends ClickableWidget {
 
         float in = Painter.ease(AetheriaMenu.age(), delay);
         context.getMatrices().pushMatrix();
-        context.getMatrices().scale(layout.scale(), layout.scale());
+        ((Matrix3x2f) context.getMatrices()).scale(layout.scale(), layout.scale());
         Painter.button(new GameCanvas(context, AetheriaMenu.pixelsPerUnit()), style, getMessage().getString(),
                 designX, designY + Math.round((1 - in) * 14), designWidth, designHeight,
                 hover, isFocused(), active, in);
