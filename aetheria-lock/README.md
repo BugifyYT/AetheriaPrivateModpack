@@ -30,3 +30,6 @@ deleting old ones, and two jars with the mod id `aetherialock` stop Fabric from 
 ## Credits
 Background art and logo come from the Aetheria launcher. Fonts: Hanken Grotesk and Jacquard 24 (SIL OFL 1.1,
 licences in `src/main/resources/assets/aetherialock/licenses`).
+
+
+The repository's GitHub Actions workflow builds this project on pushes to the compatibility-fix branch.
