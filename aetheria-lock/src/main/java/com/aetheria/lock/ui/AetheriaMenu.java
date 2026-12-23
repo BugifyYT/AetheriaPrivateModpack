@@ -1,5 +1,7 @@
 package com.aetheria.lock.ui;
 
+import org.joml.Matrix3x2f;
+
 import com.aetheria.lock.AetheriaLockClient;
 import com.aetheria.lock.mixin.PressableInvoker;
 import com.aetheria.lock.mixin.ScreenInvoker;
@@ -142,7 +144,7 @@ public final class AetheriaMenu {
         long age = age();
 
         context.getMatrices().pushMatrix();
-        context.getMatrices().scale(layout.scale(), layout.scale());
+        ((Matrix3x2f) context.getMatrices()).scale(layout.scale(), layout.scale());
         GameCanvas canvas = new GameCanvas(context, pixelsPerUnit());
         Painter.scene(canvas, layout.width(), layout.height(), time);
         Painter.navigation(canvas, layout.width(), age);
