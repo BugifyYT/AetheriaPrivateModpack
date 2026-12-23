@@ -32,4 +32,4 @@ Background art and logo come from the Aetheria launcher. Fonts: Hanken Grotesk a
 licences in `src/main/resources/assets/aetherialock/licenses`).
 
 
-The repository's GitHub Actions workflow builds this project on pushes to the compatibility-fix branch.
+The repository's GitHub Actions workflow builds this project on pushes to the compatibility-fix branch from the `aetheria-lock` directory.
