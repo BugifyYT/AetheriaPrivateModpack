@@ -3,10 +3,9 @@ name: Aetheria Lock build
 on:
   push:
     branches:
-      - fix/aetheria-lock-joml-1.1.1
+      - "fix/aetheria-lock-joml-1.1.1"
     paths:
       - "aetheria-lock/**"
-      - ".github/workflows/aetheria-lock-build.yml"
   workflow_dispatch:
 
 permissions:
@@ -23,9 +22,9 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-      - name: Build with Gradle
+      - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
-      - name: Compile and test
+      - name: Build
         run: cd aetheria-lock && ./gradlew clean build --no-daemon
       - name: Upload mod jar
         uses: actions/upload-artifact@v4
