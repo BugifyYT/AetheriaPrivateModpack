@@ -1,4 +1,4 @@
-# Aetheria Lock 1.1.0
+# Aetheria Lock 1.1.1
 
 Client-side Fabric mod (Minecraft 1.21.11) that turns the title screen into the Aetheria launcher's home screen.
 
@@ -18,7 +18,7 @@ The distributed jar was built with `tools/offline-build` (no access to Mojang/Fa
 
     sh tools/offline-build/build.sh . <FabricMC/yarn checkout, branch 1.21.11> aetheria-lock-1.0.0.jar
 
-The Gradle build has **not** been run yet, and the jar has **not** been launched in game.
+The 1.1.1 patch invokes matrix scaling through JOML's stable `Matrix3x2f` base type. This avoids linking against a covariant `Matrix3x2fStack.scale` return descriptor that is not present in Minecraft 1.21.11's bundled JOML. A successful Gradle build and an in-game launch are still required before distribution.
 
 ## Releasing
 Keep the filename `aetheria-lock-1.0.0.jar`: the launcher copies files over an existing install without
