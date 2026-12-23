@@ -15,7 +15,8 @@ cls(N+'client.sound.SoundManager'); cls(N+'client.font.TextRenderer',f'public in
 cls(N+'client.util.Window',f'public int getScaleFactor(){x}'); cls(N+'client.session.Session',f'public String getUsername(){x}')
 cls(N+'client.texture.PlayerSkinProvider',f'public java.util.function.Supplier<net.minecraft.entity.player.SkinTextures> supplySkinTextures(com.mojang.authlib.GameProfile p, boolean b){x}')
 cls(N+'entity.player.SkinTextures'); cls(N+'client.gl.RenderPipelines','public static com.mojang.blaze3d.pipeline.RenderPipeline GUI_TEXTURED;')
-cls('com.mojang.blaze3d.pipeline.RenderPipeline'); cls('com.mojang.authlib.GameProfile'); cls('org.joml.Matrix3x2fStack','public Matrix3x2fStack pushMatrix(){return this;} public Matrix3x2fStack popMatrix(){return this;} public Matrix3x2fStack scale(float x,float y){return this;}')
+cls('com.mojang.blaze3d.pipeline.RenderPipeline'); cls('com.mojang.authlib.GameProfile'); cls('org.joml.Matrix3x2f','public Matrix3x2f scale(float x,float y){return this;}')
+cls('org.joml.Matrix3x2fStack','public Matrix3x2fStack pushMatrix(){return this;} public Matrix3x2fStack popMatrix(){return this;}','extends org.joml.Matrix3x2f')
 cls(G+'DrawContext',f'''public void fill(int a,int b,int c,int d,int e){x}
 public void drawTexture(com.mojang.blaze3d.pipeline.RenderPipeline p, net.minecraft.util.Identifier id,int x,int y,float u,float v,int w,int h,int rw,int rh,int tw,int th,int color){x}
 public void drawText(net.minecraft.client.font.TextRenderer r, net.minecraft.text.Text t,int x,int y,int c,boolean s){x} public org.joml.Matrix3x2fStack getMatrices(){x}''')
