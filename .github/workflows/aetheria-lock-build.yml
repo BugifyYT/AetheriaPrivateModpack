@@ -1,15 +1,16 @@
-name: Aetheria Lock build
+name: Aetheria Lock build and release
 
 on:
   push:
     branches:
-      - "fix/aetheria-lock-joml-1.1.1"
+      - main
     paths:
       - "aetheria-lock/**"
+      - ".github/workflows/aetheria-lock-build.yml"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -26,10 +27,21 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
       - name: Build
         run: cd aetheria-lock && ./gradlew clean build --no-daemon
-      - name: Upload mod jar
+      - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: aetheria-lock-1.1.1
+          name: aetheria-lock-1.1.2
           path: aetheria-lock/build/libs/*.jar
           if-no-files-found: error
           retention-days: 14
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: aetheria-lock-v1.1.2
+          name: Aetheria Lock 1.1.2
+          body: |
+            Aetheria Lock 1.1.2 for Minecraft 1.21.11 / Fabric.
+            - Play connects directly to aetheria.gleeze.com.
+            - Updated navigation typography and gold star markers.
+          files: aetheria-lock/build/libs/*.jar
+          fail_on_unmatched_files: true
