@@ -67,7 +67,7 @@ public final class Painter {
                 float seed = hash(f * 31 + i);
                 float travel = frac(time / (1700f + 700f * hash(i * 7 + f)) + seed);
                 int bx = fall[0] + Math.round(hash(i * 13 + f * 5) * (fall[1] - fall[0] - 3));
-                int by = fall[2] + Math.round(travel * travel * (length - 26)); // falling water speeds up
+                int by = fall[2] + Math.round(travel * travel * (length - 26));
                 float alpha = 0.55f * (float) Math.sin(travel * Math.PI);
                 c.fill(x + Math.round(bx * s), y + Math.round(by * s), x + Math.round((bx + 3) * s),
                         y + Math.round((by + 12 + 14 * travel) * s), argb(0xF4F8FF, alpha));
@@ -91,16 +91,16 @@ public final class Painter {
 
     public static void navigation(Canvas c, int width, long age) {
         float in = ease(age, 0);
-        for (int i = 0; i < 14; i++) { // soft scrim so the nav stays readable over bright sky
+        for (int i = 0; i < 14; i++) {
             c.fill(0, i * 6, width, (i + 1) * 6, argb(NIGHT, 0.55f * (1f - i / 14f)));
         }
         c.image(Art.MARK, 25, 14, 22, 20, argb(0xFFFFFF, in));
-        int homeWidth = c.textWidth("Home", Font.BODY);
-        c.text("Home", Font.BODY, 68, Font.BODY.baseline(24), argb(0xFFFFFF, in));
+        int homeWidth = c.textWidth("Home", Font.BUTTON);
+        c.text("Home", Font.BUTTON, 68, Font.BUTTON.baseline(24), argb(0xFFFFFF, in));
         sparkle(c, 68 + homeWidth / 2, 41, argb(GOLD, in));
     }
 
-    /** The little four-point star under the active tab. */
+    /** The little four-point star under every navigation tab. */
     private static void sparkle(Canvas c, int cx, int cy, int argb) {
         c.fill(cx - 1, cy - 4, cx + 1, cy + 4, argb);
         c.fill(cx - 4, cy - 1, cx + 4, cy + 1, argb);
@@ -117,13 +117,16 @@ public final class Painter {
 
     public static void button(Canvas c, Style style, String label, int x, int y, int w, int h,
                               float hover, boolean focused, boolean active, float alpha) {
-        if (alpha <= 0.03f) return; // the font renderer treats alpha near zero as opaque
+        if (alpha <= 0.03f) return;
         float lit = active ? Math.max(hover, focused ? 1f : 0f) : 0f;
         if (style == Style.NAV || style == Style.CREDIT) {
-            Font font = style == Style.NAV ? Font.BODY : Font.SMALL;
+            Font font = style == Style.NAV ? Font.BUTTON : Font.SMALL;
             int color = mix(MUTED, 0xFFFFFF, lit);
             int tx = x + (w - c.textWidth(label, font)) / 2;
             c.text(label, font, tx, font.baseline(y + h / 2), argb(color, alpha));
+            if (style == Style.NAV) {
+                sparkle(c, tx + c.textWidth(label, font) / 2, y + h - 1, argb(GOLD, alpha));
+            }
             if (lit > 0.03f) c.fill(tx, y + h - 5, tx + c.textWidth(label, font), y + h - 4, argb(GOLD, lit * alpha));
             return;
         }
